@@ -1,31 +1,91 @@
-# 💫 About Me:
-## 🌟 About Me<br><br>I am a data enthusiast with a strong inclination toward transforming raw information into meaningful insights and actionable intelligence. My interests span across **data engineering, data analysis, and emerging AI-driven systems**, allowing me to approach problems from both a technical and strategic perspective.<br><br>With a foundation in **Python and data-centric tools**, I focus on building structured pipelines, performing data validation, and uncovering patterns that support informed decision-making. I am particularly interested in working with data across its entire lifecycle — from ingestion and cleaning to analysis and visualization.<br><br>I continuously strive to strengthen my ability to adapt across roles within the data domain, whether it involves **engineering robust data systems, analyzing trends, or contributing to intelligent solutions**.<br><br>Driven by curiosity and consistency, I aim to grow into a versatile professional capable of handling diverse responsibilities in the evolving landscape of data and technology.<br>
+<h1 align="left">𝑯𝒊, 𝑰'𝒎 𝑴𝒂𝒏𝒊𝒔𝒉𝒂 𝒓𝒂𝒏𝒊</h1>
 
+###
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/isha.builds) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/manisha-rani-1b196a377) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manisharani.ai@gmail.com) 
+<p align="left">𝘋𝘢𝘵𝘢 𝘌𝘯𝘵𝘩𝘶𝘴𝘪𝘢𝘴𝘵 | 𝘈𝘴𝘱𝘪𝘳𝘪𝘯𝘨 𝘋𝘢𝘵𝘢 𝘌𝘯𝘨𝘪𝘯𝘦𝘦𝘳</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=plastic&logo=Apache%20Airflow&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=plastic&logo=jira&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=plastic&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=manisha-ai0&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=manisha-ai0&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=manisha-ai0&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+###
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=manisha-ai0&theme=rose_pine&no-frame=false&no-bg=false&margin-w=4)
+<h2 align="left">𝑨𝒃𝒐𝒖𝒕 𝒎𝒆</h2>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+###
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=manisha-ai0&limit=5&theme=rose_pine&combine_all_yearly_contributions=true)
+<p align="left">⭐ 𝘐’𝘮 𝘢 𝘴𝘵𝘶𝘥𝘦𝘯𝘵 𝘢𝘯𝘥 𝘤𝘶𝘳𝘪𝘰𝘶𝘴 𝘮𝘪𝘯𝘥 |𝘦𝘮𝘦𝘳𝘨𝘪𝘯𝘨 𝘥𝘢𝘵𝘢 𝘦𝘯𝘵𝘩𝘶𝘴𝘪𝘢𝘴𝘵<br>𝘐 𝘦𝘯𝘫𝘰𝘺 𝘦𝘹𝘱𝘭𝘰𝘳𝘪𝘯𝘨 𝘥𝘢𝘵𝘢, 𝘣𝘶𝘪𝘭𝘥𝘪𝘯𝘨 𝘮𝘦𝘢𝘯𝘪𝘯𝘨𝘧𝘶𝘭 𝘱𝘳𝘰𝘫𝘦𝘤𝘵𝘴, 𝘢𝘯𝘥 𝘶𝘯𝘥𝘦𝘳𝘴𝘵𝘢𝘯𝘥𝘪𝘯𝘨 𝘩𝘰𝘸 𝘵𝘦𝘤𝘩𝘯𝘰𝘭𝘰𝘨𝘺 𝘴𝘩𝘢𝘱𝘦𝘴 𝘵𝘩𝘦 𝘸𝘰𝘳𝘭𝘥 𝘢𝘳𝘰𝘶𝘯𝘥 𝘶𝘴.   𝘎𝘶𝘪𝘥𝘦𝘥 𝘣𝘺 𝘤𝘶𝘳𝘪𝘰𝘴𝘪𝘵𝘺 𝘢𝘯𝘥 𝘤𝘰𝘯𝘴𝘪𝘴𝘵𝘦𝘯𝘤𝘺, 𝘐’𝘮 𝘴𝘵𝘦𝘢𝘥𝘪𝘭𝘺 𝘨𝘳𝘰𝘸𝘪𝘯𝘨 𝘪𝘯𝘵𝘰 𝘵𝘩𝘦 𝘧𝘪𝘦𝘭𝘥 𝘰𝘧 𝘥𝘢𝘵𝘢 𝘢𝘯𝘥 𝘪𝘯𝘵𝘦𝘭𝘭𝘪𝘨𝘦𝘯𝘵 𝘴𝘺𝘴𝘵𝘦𝘮𝘴.</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=manisha-ai0&icon=0&color=5)](https://visitcount.itsvg.in)
+###
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ManishaRani9) 
+<h2 align="left">𝑻𝒆𝒄𝒉 𝑺𝒕𝒂𝒄𝒌</h2>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="matlab logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/html5/E34F26" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/jira/0052CC" height="40" alt="jira logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" height="40" alt="jupyter logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="40" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/netlify/00C7B7" height="40" alt="netlify logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="40" alt="supabase logo"  />
+</div>
+
+###
+
+<img align="right" height="90" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHQ2OTMyMDN2bmV5Yzk0cWR4d29hZmVha21lb2RsYzcxdzloZHVuNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/137EaR4vAOCn1S/giphy.gif"  />
+
+###
+
+<p align="left">• 𝘐 𝘦𝘯𝘫𝘰𝘺 𝘦𝘹𝘱𝘭𝘰𝘳𝘪𝘯𝘨 𝘵𝘩𝘦 𝘤𝘰𝘮𝘱𝘭𝘦𝘵𝘦 𝘭𝘪𝘧𝘦𝘤𝘺𝘤𝘭𝘦 𝘰𝘧 𝘥𝘢𝘵𝘢, 𝘧𝘳𝘰𝘮 𝘪𝘯𝘨𝘦𝘴𝘵𝘪𝘰𝘯 𝘢𝘯𝘥 𝘤𝘭𝘦𝘢𝘯𝘪𝘯𝘨 𝘵𝘰 𝘢𝘯𝘢𝘭𝘺𝘴𝘪𝘴 𝘢𝘯𝘥 𝘷𝘪𝘴𝘶𝘢𝘭𝘪𝘻𝘢𝘵𝘪𝘰𝘯. <br> •  𝘣𝘶𝘪𝘭𝘵 𝘢 𝘩𝘦𝘢𝘭𝘵𝘩𝘤𝘢𝘳𝘦 𝘥𝘢𝘵𝘢 𝘱𝘪𝘱𝘦𝘭𝘪𝘯𝘦 𝘧𝘰𝘤𝘶𝘴𝘪𝘯𝘨 𝘰𝘯 𝘥𝘢𝘵𝘢 𝘴𝘵𝘳𝘶𝘤𝘵𝘶𝘳𝘪𝘯𝘨, 𝘷𝘢𝘭𝘪𝘥𝘢𝘵𝘪𝘰𝘯, 𝘢𝘯𝘥 𝘱𝘳𝘪𝘷𝘢𝘤𝘺 𝘵𝘩𝘳𝘰𝘶𝘨𝘩 𝘮𝘢𝘴𝘬𝘪𝘯𝘨. <br> •  𝘢𝘪𝘮 𝘵𝘰 𝘶𝘯𝘥𝘦𝘳𝘴𝘵𝘢𝘯𝘥 𝘩𝘰𝘸 𝘳𝘦𝘢𝘭-𝘸𝘰𝘳𝘭𝘥 𝘥𝘢𝘵𝘢 𝘴𝘺𝘴𝘵𝘦𝘮𝘴 𝘧𝘶𝘯𝘤𝘵𝘪𝘰𝘯 𝘵𝘩𝘳𝘰𝘶𝘨𝘩 𝘱𝘳𝘢𝘤𝘵𝘪𝘤𝘢𝘭, 𝘩𝘢𝘯𝘥𝘴-𝘰𝘯 𝘱𝘳𝘰𝘫𝘦𝘤𝘵𝘴. <br> • 𝘐 𝘢𝘮 𝘪𝘯𝘵𝘦𝘳𝘦𝘴𝘵𝘦𝘥 𝘪𝘯 𝘥𝘢𝘵𝘢 𝘦𝘯𝘨𝘪𝘯𝘦𝘦𝘳𝘪𝘯𝘨, 𝘢𝘯𝘢𝘭𝘺𝘵𝘪𝘤𝘴, 𝘢𝘯𝘥 𝘈𝘐-𝘥𝘳𝘪𝘷𝘦𝘯 𝘴𝘺𝘴𝘵𝘦𝘮𝘴. <br> •  𝘤𝘰𝘯𝘵𝘪𝘯𝘶𝘰𝘶𝘴𝘭𝘺 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 , 𝘦𝘹𝘱𝘦𝘳𝘪𝘮𝘦𝘯𝘵𝘪𝘯𝘨, 𝘢𝘯𝘥 𝘦𝘹𝘱𝘢𝘯𝘥𝘪𝘯𝘨 𝘮𝘺 𝘵𝘦𝘤𝘩𝘯𝘪𝘤𝘢𝘭 𝘱𝘦𝘳𝘴𝘱𝘦𝘤𝘵𝘪𝘷𝘦.</p>
+
+###
+
+<h3 align="left">𝑪𝒐𝒏𝒕𝒂𝒄𝒕 𝑴𝒆</h3>
+
+###
+
+<div align="left">
+  <a href="www.linkedin.com/in/manisha-rani-1b196a377" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  </a>
+  <a href="https://www.instagram.com/isha.builds/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
+  </a>
+  <a href="manisharani.ai@gmail.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  </a>
+</div>
+
+###
+
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+</div>
+
+###
